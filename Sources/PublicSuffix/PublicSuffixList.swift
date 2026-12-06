@@ -4,8 +4,8 @@
 //# The material(s) to generate this file was/were obtained from below:
 //
 // URL: https://publicsuffix.org/list/public_suffix_list.dat
-// Last-Modified: 2026-11-27T12:48:47Z
-// ETag: "913d913bf5e26f47319392ddf065b3fd"
+// Last-Modified: 2026-12-04T14:00:25Z
+// ETag: "eb603eb9c48939fdc20ab51ad9c46b2d"
 
 // NOTICE: Original source code is licensed under Mozilla Public License Version 2.0 (MPL2.0)
 //         and, this file contains the source converted to Swift language.
@@ -1901,6 +1901,12 @@ extension PublicSuffix {
       .termination,
     ]
   )
+  private static let _negative_app_abasthan: PublicSuffix.Node = .label(
+    "abasthan",
+    next: [
+      .termination,
+    ]
+  )
   private static let _negative_app_agilevibes: PublicSuffix.Node = .label(
     "agilevibes",
     next: [
@@ -1939,6 +1945,12 @@ extension PublicSuffix {
   )
   private static let _negative_app_botdash: PublicSuffix.Node = .label(
     "botdash",
+    next: [
+      .termination,
+    ]
+  )
+  private static let _negative_app_brainerce: PublicSuffix.Node = .label(
+    "brainerce",
     next: [
       .termination,
     ]
@@ -2117,6 +2129,12 @@ extension PublicSuffix {
       .termination,
     ]
   )
+  private static let _negative_app_frmr: PublicSuffix.Node = .label(
+    "frmr",
+    next: [
+      .termination,
+    ]
+  )
   private static let _negative_app_gadget: PublicSuffix.Node = .label(
     "gadget",
     next: [
@@ -2169,6 +2187,12 @@ extension PublicSuffix {
     "loginline",
     next: [
       .termination,
+    ]
+  )
+  private static let _negative_app_loop32: PublicSuffix.Node = .label(
+    "loop32",
+    next: [
+      .any,
     ]
   )
   private static let _negative_app_lovable_auth: PublicSuffix.Node = .label(
@@ -2238,6 +2262,12 @@ extension PublicSuffix {
       .termination,
       _negative_app_modelence_cloud,
       _negative_app_modelence_sandbox,
+    ]
+  )
+  private static let _negative_app_mysoftr: PublicSuffix.Node = .label(
+    "mysoftr",
+    next: [
+      .termination,
     ]
   )
   private static let _negative_app_mythex: PublicSuffix.Node = .label(
@@ -2426,7 +2456,7 @@ extension PublicSuffix {
   private static let _negative_app_strw: PublicSuffix.Node = .label(
     "strw",
     next: [
-      .termination,
+      .any,
     ]
   )
   private static let _negative_app_telebit: PublicSuffix.Node = .label(
@@ -2499,6 +2529,7 @@ extension PublicSuffix {
     "app",
     next: [
       .termination,
+      _negative_app_abasthan,
       _negative_app_agilevibes,
       _negative_app_aiven,
       _negative_app_aiwebinfra,
@@ -2506,6 +2537,7 @@ extension PublicSuffix {
       _negative_app_beget,
       _negative_app_blacktops,
       _negative_app_botdash,
+      _negative_app_brainerce,
       _negative_app_brave,
       _negative_app_claude,
       _negative_app_clerk,
@@ -2527,6 +2559,7 @@ extension PublicSuffix {
       _negative_app_fastedge,
       _negative_app_flutterflow,
       _negative_app_framer,
+      _negative_app_frmr,
       _negative_app_gadget,
       _negative_app_github,
       _negative_app_glideos,
@@ -2536,6 +2569,7 @@ extension PublicSuffix {
       _negative_app_hostney,
       _negative_app_lambforge,
       _negative_app_loginline,
+      _negative_app_loop32,
       _negative_app_lovable,
       _negative_app_luyani,
       _negative_app_magicpatterns,
@@ -2544,6 +2578,7 @@ extension PublicSuffix {
       _negative_app_miren,
       _negative_app_mocha,
       _negative_app_modelence,
+      _negative_app_mysoftr,
       _negative_app_mythex,
       _negative_app_netlify,
       _negative_app_ngrok,
@@ -9209,6 +9244,12 @@ extension PublicSuffix {
       .termination,
     ]
   )
+  private static let _negative_cc_hidns: PublicSuffix.Node = .label(
+    "hidns",
+    next: [
+      .termination,
+    ]
+  )
   private static let _negative_cc_loc: PublicSuffix.Node = .label(
     "loc",
     next: [
@@ -9284,6 +9325,7 @@ extension PublicSuffix {
       _negative_cc_ftpaccess,
       _negative_cc_gameHserver,
       _negative_cc_gu,
+      _negative_cc_hidns,
       _negative_cc_loc,
       _negative_cc_myphotos,
       _negative_cc_pvf,
@@ -9914,6 +9956,12 @@ extension PublicSuffix {
     "encoway",
     next: [
       _negative_cloud_encoway_eu,
+    ]
+  )
+  private static let _negative_cloud_hercules: PublicSuffix.Node = .label(
+    "hercules",
+    next: [
+      .any,
     ]
   )
   private static let _negative_cloud_host: PublicSuffix.Node = .label(
@@ -10669,6 +10717,7 @@ extension PublicSuffix {
       _negative_cloud_elementor,
       _negative_cloud_emergent,
       _negative_cloud_encoway,
+      _negative_cloud_hercules,
       _negative_cloud_host,
       _negative_cloud_hostney,
       _negative_cloud_hstgr,
@@ -17502,6 +17551,12 @@ extension PublicSuffix {
       .termination,
     ]
   )
+  private static let _negative_com_bigscootsHstaging: PublicSuffix.Node = .label(
+    "bigscoots-staging",
+    next: [
+      .termination,
+    ]
+  )
   private static let _negative_com_blogdns: PublicSuffix.Node = .label(
     "blogdns",
     next: [
@@ -18526,6 +18581,12 @@ extension PublicSuffix {
       .termination,
     ]
   )
+  private static let _negative_com_framersandbox: PublicSuffix.Node = .label(
+    "framersandbox",
+    next: [
+      .termination,
+    ]
+  )
   private static let _negative_com_freeboxHos: PublicSuffix.Node = .label(
     "freebox-os",
     next: [
@@ -18540,6 +18601,12 @@ extension PublicSuffix {
   )
   private static let _negative_com_freemyip: PublicSuffix.Node = .label(
     "freemyip",
+    next: [
+      .termination,
+    ]
+  )
+  private static let _negative_com_freshasite: PublicSuffix.Node = .label(
+    "freshasite",
     next: [
       .termination,
     ]
@@ -19007,12 +19074,6 @@ extension PublicSuffix {
       .termination,
     ]
   )
-  private static let _negative_com_herculesHapp: PublicSuffix.Node = .label(
-    "hercules-app",
-    next: [
-      .termination,
-    ]
-  )
   private static let _negative_com_herculesHdev: PublicSuffix.Node = .label(
     "hercules-dev",
     next: [
@@ -19113,6 +19174,12 @@ extension PublicSuffix {
   )
   private static let _negative_com_hotelwithflight: PublicSuffix.Node = .label(
     "hotelwithflight",
+    next: [
+      .termination,
+    ]
+  )
+  private static let _negative_com_html2site: PublicSuffix.Node = .label(
+    "html2site",
     next: [
       .termination,
     ]
@@ -19532,6 +19599,12 @@ extension PublicSuffix {
       .termination,
     ]
   )
+  private static let _negative_com_kgdrop: PublicSuffix.Node = .label(
+    "kgdrop",
+    next: [
+      .termination,
+    ]
+  )
   private static let _negative_com_kozow: PublicSuffix.Node = .label(
     "kozow",
     next: [
@@ -19896,6 +19969,19 @@ extension PublicSuffix {
     "myvnc",
     next: [
       .termination,
+    ]
+  )
+  private static let _negative_com_myxclade_api: PublicSuffix.Node = .label(
+    "api",
+    next: [
+      .termination,
+    ]
+  )
+  private static let _negative_com_myxclade: PublicSuffix.Node = .label(
+    "myxclade",
+    next: [
+      .termination,
+      _negative_com_myxclade_api,
     ]
   )
   private static let _negative_com_ncloud_objectstorage_kr: PublicSuffix.Node = .label(
@@ -20459,6 +20545,43 @@ extension PublicSuffix {
       .any,
     ]
   )
+  private static let _negative_com_quanticxusercontent_aos_apps: PublicSuffix.Node = .label(
+    "apps",
+    next: [
+      .termination,
+    ]
+  )
+  private static let _negative_com_quanticxusercontent_aos: PublicSuffix.Node = .label(
+    "aos",
+    next: [
+      _negative_com_quanticxusercontent_aos_apps,
+    ]
+  )
+  private static let _negative_com_quanticxusercontent_qa_aos_apps: PublicSuffix.Node = .label(
+    "apps",
+    next: [
+      .termination,
+    ]
+  )
+  private static let _negative_com_quanticxusercontent_qa_aos: PublicSuffix.Node = .label(
+    "aos",
+    next: [
+      _negative_com_quanticxusercontent_qa_aos_apps,
+    ]
+  )
+  private static let _negative_com_quanticxusercontent_qa: PublicSuffix.Node = .label(
+    "qa",
+    next: [
+      _negative_com_quanticxusercontent_qa_aos,
+    ]
+  )
+  private static let _negative_com_quanticxusercontent: PublicSuffix.Node = .label(
+    "quanticxusercontent",
+    next: [
+      _negative_com_quanticxusercontent_aos,
+      _negative_com_quanticxusercontent_qa,
+    ]
+  )
   private static let _negative_com_quicksytes: PublicSuffix.Node = .label(
     "quicksytes",
     next: [
@@ -20934,6 +21057,12 @@ extension PublicSuffix {
       .termination,
     ]
   )
+  private static let _negative_com_visordeploy: PublicSuffix.Node = .label(
+    "visordeploy",
+    next: [
+      .termination,
+    ]
+  )
   private static let _negative_com_vivenushop: PublicSuffix.Node = .label(
     "vivenushop",
     next: [
@@ -21176,6 +21305,7 @@ extension PublicSuffix {
       _negative_com_barsycenter,
       _negative_com_barsyonline,
       _negative_com_base44Hsandbox,
+      _negative_com_bigscootsHstaging,
       _negative_com_blogdns,
       _negative_com_blogspot,
       _negative_com_blogsyte,
@@ -21275,9 +21405,11 @@ extension PublicSuffix {
       _negative_com_fldrv,
       _negative_com_forgeblocks,
       _negative_com_framercanvas,
+      _negative_com_framersandbox,
       _negative_com_freeboxHos,
       _negative_com_freeboxos,
       _negative_com_freemyip,
+      _negative_com_freshasite,
       _negative_com_fromHak,
       _negative_com_fromHal,
       _negative_com_fromHar,
@@ -21343,7 +21475,6 @@ extension PublicSuffix {
       _negative_com_hatenablog,
       _negative_com_hatenadiary,
       _negative_com_healthHcarereform,
-      _negative_com_herculesHapp,
       _negative_com_herculesHdev,
       _negative_com_herokuapp,
       _negative_com_hk,
@@ -21357,6 +21488,7 @@ extension PublicSuffix {
       _negative_com_hostedpi,
       _negative_com_hosteur,
       _negative_com_hotelwithflight,
+      _negative_com_html2site,
       _negative_com_iamallama,
       _negative_com_ikHserver,
       _negative_com_ipHddns,
@@ -21423,6 +21555,7 @@ extension PublicSuffix {
       _negative_com_jelastic,
       _negative_com_jpn,
       _negative_com_kasserver,
+      _negative_com_kgdrop,
       _negative_com_kozow,
       _negative_com_la1Hplenit,
       _negative_com_ladesk,
@@ -21466,6 +21599,7 @@ extension PublicSuffix {
       _negative_com_mythicHbeasts,
       _negative_com_mytuleap,
       _negative_com_myvnc,
+      _negative_com_myxclade,
       _negative_com_ncloud,
       _negative_com_ncloudstorage,
       _negative_com_ncpstorage,
@@ -21509,6 +21643,7 @@ extension PublicSuffix {
       _negative_com_qualifioapp,
       _negative_com_qualyhqpartner,
       _negative_com_qualyhqportal,
+      _negative_com_quanticxusercontent,
       _negative_com_quicksytes,
       _negative_com_quipelements,
       _negative_com_rackmaze,
@@ -21580,6 +21715,7 @@ extension PublicSuffix {
       _negative_com_us,
       _negative_com_us1Hplenit,
       _negative_com_vipsinaapp,
+      _negative_com_visordeploy,
       _negative_com_vivenushop,
       _negative_com_vultrobjects,
       _negative_com_wHcorpHstaticblitz,
@@ -22318,6 +22454,12 @@ extension PublicSuffix {
       _negative_cz_muni_cloud,
     ]
   )
+  private static let _negative_cz_pdaspace: PublicSuffix.Node = .label(
+    "pdaspace",
+    next: [
+      .termination,
+    ]
+  )
   private static let _negative_cz_realm: PublicSuffix.Node = .label(
     "realm",
     next: [
@@ -22334,6 +22476,7 @@ extension PublicSuffix {
       _negative_cz_gov,
       _negative_cz_metacentrum,
       _negative_cz_muni,
+      _negative_cz_pdaspace,
       _negative_cz_realm,
     ]
   )
@@ -23272,6 +23415,18 @@ extension PublicSuffix {
       .termination,
     ]
   )
+  private static let _negative_dev_digicompute: PublicSuffix.Node = .label(
+    "digicompute",
+    next: [
+      .termination,
+    ]
+  )
+  private static let _negative_dev_draftbit: PublicSuffix.Node = .label(
+    "draftbit",
+    next: [
+      .termination,
+    ]
+  )
   private static let _negative_dev_erp_web: PublicSuffix.Node = .label(
     "web",
     next: [
@@ -23571,6 +23726,12 @@ extension PublicSuffix {
       _negative_dev_storageapi_t3,
     ]
   )
+  private static let _negative_dev_threadedstack: PublicSuffix.Node = .label(
+    "threadedstack",
+    next: [
+      .termination,
+    ]
+  )
   private static let _negative_dev_uncld: PublicSuffix.Node = .label(
     "uncld",
     next: [
@@ -23620,6 +23781,8 @@ extension PublicSuffix {
       _negative_dev_crm,
       _negative_dev_deno,
       _negative_dev_denoHstaging,
+      _negative_dev_digicompute,
+      _negative_dev_draftbit,
       _negative_dev_erp,
       _negative_dev_evervault,
       _negative_dev_fly,
@@ -23660,6 +23823,7 @@ extension PublicSuffix {
       _negative_dev_stgstage,
       _negative_dev_storage,
       _negative_dev_storageapi,
+      _negative_dev_threadedstack,
       _negative_dev_uncld,
       _negative_dev_vercel,
       _negative_dev_vivenushop,
@@ -27532,6 +27696,12 @@ extension PublicSuffix {
       .termination,
     ]
   )
+  private static let _negative_host_lifedb: PublicSuffix.Node = .label(
+    "lifedb",
+    next: [
+      .termination,
+    ]
+  )
   private static let _negative_host_myfast: PublicSuffix.Node = .label(
     "myfast",
     next: [
@@ -27583,6 +27753,7 @@ extension PublicSuffix {
       _negative_host_half,
       _negative_host_iserv,
       _negative_host_jele,
+      _negative_host_lifedb,
       _negative_host_myfast,
       _negative_host_tempurl,
       _negative_host_voati,
@@ -47424,6 +47595,12 @@ extension PublicSuffix {
       .termination,
     ]
   )
+  private static let _negative_kr_cHom: PublicSuffix.Node = .label(
+    "c-om",
+    next: [
+      .termination,
+    ]
+  )
   private static let _negative_kr_c01: PublicSuffix.Node = .label(
     "c01",
     next: [
@@ -47647,6 +47824,12 @@ extension PublicSuffix {
       .termination,
     ]
   )
+  private static let _negative_kr_zzo: PublicSuffix.Node = .label(
+    "zzo",
+    next: [
+      .termination,
+    ]
+  )
   private static let _negative_kr: PublicSuffix.Node = .label(
     "kr",
     next: [
@@ -47654,6 +47837,7 @@ extension PublicSuffix {
       _negative_kr_ac,
       _negative_kr_ai,
       _negative_kr_busan,
+      _negative_kr_cHom,
       _negative_kr_c01,
       _negative_kr_chungbuk,
       _negative_kr_chungnam,
@@ -47690,6 +47874,7 @@ extension PublicSuffix {
       _negative_kr_seoul,
       _negative_kr_ulsan,
       _negative_kr_vki,
+      _negative_kr_zzo,
     ]
   )
   private static let _negative_krd_co: PublicSuffix.Node = .label(
@@ -53478,10 +53663,17 @@ extension PublicSuffix {
       .termination,
     ]
   )
+  private static let _negative_ninja_dyn: PublicSuffix.Node = .label(
+    "dyn",
+    next: [
+      .termination,
+    ]
+  )
   private static let _negative_ninja: PublicSuffix.Node = .label(
     "ninja",
     next: [
       .termination,
+      _negative_ninja_dyn,
     ]
   )
   private static let _negative_nissan: PublicSuffix.Node = .label(
@@ -60950,8 +61142,26 @@ extension PublicSuffix {
       .termination,
     ]
   )
+  private static let _negative_page_deed: PublicSuffix.Node = .label(
+    "deed",
+    next: [
+      .termination,
+    ]
+  )
   private static let _negative_page_deuxfleurs: PublicSuffix.Node = .label(
     "deuxfleurs",
+    next: [
+      .termination,
+    ]
+  )
+  private static let _negative_page_draftbit: PublicSuffix.Node = .label(
+    "draftbit",
+    next: [
+      .termination,
+    ]
+  )
+  private static let _negative_page_flypod: PublicSuffix.Node = .label(
+    "flypod",
     next: [
       .termination,
     ]
@@ -61054,7 +61264,10 @@ extension PublicSuffix {
       _negative_page_blacktops,
       _negative_page_bonto,
       _negative_page_codeberg,
+      _negative_page_deed,
       _negative_page_deuxfleurs,
+      _negative_page_draftbit,
+      _negative_page_flypod,
       _negative_page_ginta,
       _negative_page_heyflow,
       _negative_page_hlx,
@@ -61412,6 +61625,12 @@ extension PublicSuffix {
       _negative_pizza_ngrok,
     ]
   )
+  private static let _negative_pk_1sol: PublicSuffix.Node = .label(
+    "1sol",
+    next: [
+      .termination,
+    ]
+  )
   private static let _negative_pk_ac: PublicSuffix.Node = .label(
     "ac",
     next: [
@@ -61506,6 +61725,7 @@ extension PublicSuffix {
     "pk",
     next: [
       .termination,
+      _negative_pk_1sol,
       _negative_pk_ac,
       _negative_pk_biz,
       _negative_pk_com,
@@ -64862,6 +65082,12 @@ extension PublicSuffix {
       .termination,
     ]
   )
+  private static let _negative_run_ferrite: PublicSuffix.Node = .label(
+    "ferrite",
+    next: [
+      .termination,
+    ]
+  )
   private static let _negative_run_liara_iran: PublicSuffix.Node = .label(
     "iran",
     next: [
@@ -64960,6 +65186,12 @@ extension PublicSuffix {
       .termination,
     ]
   )
+  private static let _negative_run_xver: PublicSuffix.Node = .label(
+    "xver",
+    next: [
+      .any,
+    ]
+  )
   private static let _negative_run: PublicSuffix.Node = .label(
     "run",
     next: [
@@ -64971,6 +65203,7 @@ extension PublicSuffix {
       _negative_run_code,
       _negative_run_database,
       _negative_run_development,
+      _negative_run_ferrite,
       _negative_run_liara,
       _negative_run_lovable,
       _negative_run_migration,
@@ -64985,6 +65218,7 @@ extension PublicSuffix {
       _negative_run_val,
       _negative_run_vercel,
       _negative_run_wix,
+      _negative_run_xver,
     ]
   )
   private static let _negative_rw_ac: PublicSuffix.Node = .label(
@@ -66188,6 +66422,18 @@ extension PublicSuffix {
       .termination,
     ]
   )
+  private static let _negative_site_applippli: PublicSuffix.Node = .label(
+    "applippli",
+    next: [
+      .termination,
+    ]
+  )
+  private static let _negative_site_artifen: PublicSuffix.Node = .label(
+    "artifen",
+    next: [
+      .termination,
+    ]
+  )
   private static let _negative_site_barsy: PublicSuffix.Node = .label(
     "barsy",
     next: [
@@ -66276,6 +66522,12 @@ extension PublicSuffix {
   )
   private static let _negative_site_docsflowy: PublicSuffix.Node = .label(
     "docsflowy",
+    next: [
+      .termination,
+    ]
+  )
+  private static let _negative_site_elf: PublicSuffix.Node = .label(
+    "elf",
     next: [
       .termination,
     ]
@@ -66412,6 +66664,12 @@ extension PublicSuffix {
       .termination,
     ]
   )
+  private static let _negative_site_runable: PublicSuffix.Node = .label(
+    "runable",
+    next: [
+      .termination,
+    ]
+  )
   private static let _negative_site_scw_ams: PublicSuffix.Node = .label(
     "ams",
     next: [
@@ -66485,6 +66743,8 @@ extension PublicSuffix {
     next: [
       .termination,
       _negative_site_agental,
+      _negative_site_applippli,
+      _negative_site_artifen,
       _negative_site_barsy,
       _negative_site_byen,
       _negative_site_caffeine,
@@ -66497,6 +66757,7 @@ extension PublicSuffix {
       _negative_site_cpanel,
       _negative_site_cyon,
       _negative_site_docsflowy,
+      _negative_site_elf,
       _negative_site_fastvps,
       _negative_site_figma,
       _negative_site_figmaHgov,
@@ -66519,6 +66780,7 @@ extension PublicSuffix {
       _negative_site_playcode,
       _negative_site_preview,
       _negative_site_puter,
+      _negative_site_runable,
       _negative_site_scw,
       _negative_site_sol,
       _negative_site_sourcecraft,
@@ -66734,6 +66996,12 @@ extension PublicSuffix {
       .termination,
     ]
   )
+  private static let _negative_so_zite: PublicSuffix.Node = .label(
+    "zite",
+    next: [
+      .termination,
+    ]
+  )
   private static let _negative_so: PublicSuffix.Node = .label(
     "so",
     next: [
@@ -66745,6 +67013,7 @@ extension PublicSuffix {
       _negative_so_net,
       _negative_so_org,
       _negative_so_surveys,
+      _negative_so_zite,
     ]
   )
   private static let _negative_soccer: PublicSuffix.Node = .label(
@@ -66819,6 +67088,12 @@ extension PublicSuffix {
       .termination,
     ]
   )
+  private static let _negative_space_deepdynamic: PublicSuffix.Node = .label(
+    "deepdynamic",
+    next: [
+      .termination,
+    ]
+  )
   private static let _negative_space_deployagent: PublicSuffix.Node = .label(
     "deployagent",
     next: [
@@ -66885,6 +67160,7 @@ extension PublicSuffix {
     next: [
       .termination,
       _negative_space_appHionos,
+      _negative_space_deepdynamic,
       _negative_space_deployagent,
       _negative_space_heiyu,
       _negative_space_hf,
@@ -67915,11 +68191,18 @@ extension PublicSuffix {
       .termination,
     ]
   )
+  private static let _negative_tech_runable: PublicSuffix.Node = .label(
+    "runable",
+    next: [
+      .termination,
+    ]
+  )
   private static let _negative_tech: PublicSuffix.Node = .label(
     "tech",
     next: [
       .termination,
       _negative_tech_cleverapps,
+      _negative_tech_runable,
     ]
   )
   private static let _negative_technology_co: PublicSuffix.Node = .label(
@@ -70372,6 +70655,12 @@ extension PublicSuffix {
       .termination,
     ]
   )
+  private static let _negative_us_cHom: PublicSuffix.Node = .label(
+    "c-om",
+    next: [
+      .termination,
+    ]
+  )
   private static let _negative_us_ca_cc: PublicSuffix.Node = .label(
     "cc",
     next: [
@@ -72036,6 +72325,7 @@ extension PublicSuffix {
       _negative_us_az,
       _negative_us_azureHapi,
       _negative_us_azurewebsites,
+      _negative_us_cHom,
       _negative_us_ca,
       _negative_us_cloudns,
       _negative_us_co,
