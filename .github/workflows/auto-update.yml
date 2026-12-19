@@ -28,6 +28,8 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install --no-install-recommends -y git zsh libcurl4-openssl-dev
+      - name: Install gh-helper
+        uses: YOCKOW/gh-helper@v1
       - name: Checkout Repository
         uses: actions/checkout@v7
         with:
