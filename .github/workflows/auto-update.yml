@@ -1,7 +1,7 @@
 name: Auto-update
 on:
   schedule:
-    - cron: "0 0 * * 0"
+    - cron: "0 15 * * 6"
   workflow_dispatch: {} # Enable to run manually
 permissions:
   contents: write
@@ -28,6 +28,8 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install --no-install-recommends -y git zsh libcurl4-openssl-dev
+      - name: Install gh-helper
+        uses: YOCKOW/gh-helper@v1
       - name: Checkout Repository
         uses: actions/checkout@v7
         with:
@@ -134,6 +136,7 @@ jobs:
             git merge "${GIT_REMOTE_NAME}/${BASE_BRANCH}"
           fi
 
+          git config "branch.${TMP_BRANCH}.remote" "${GIT_REMOTE_NAME}"
           ./utils/update --commit
           git push --set-upstream "${GIT_REMOTE_NAME}" "${TMP_BRANCH}:${TMP_BRANCH}"
           ./utils/create-pr-and-merge \

@@ -76,7 +76,7 @@ if ! __isTrue "$doBuild" && ! __isTrue "$doTest"; then
     declare -r uDate=$(date '+%Y/%m/%d %H:%M:%S%z')
     set -x
     git add "$targetRelativePath"
-    git commit --message "Update the List."$'\n\n'"(Updated by script at ${uDate}.)"
+    gh-helper create-verified-commit --message "Update the List."$'\n\n'"(Updated by script at ${uDate}.)"
     { set +x; } 2>/dev/null
   fi
 fi

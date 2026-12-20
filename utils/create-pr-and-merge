@@ -4,7 +4,7 @@
 #
 # create-pr-and-merge
 #
-# © 2025 YOCKOW.
+# © 2025-2026 YOCKOW.
 #   Licensed under MIT License.
 #   See "LICENSE.txt" for more information.
 #
@@ -100,18 +100,8 @@ if [[ -n "$oldPRURL" ]]; then
   set -e
 fi
 
-sleep 10
-gh pr checks --watch --fail-fast "$newPRURL"
-
-declare checksState="UNEXPECTED"
-checksState="$(gh pr checks --json state --jq '.[].state' "$newPRURL" | sort -u)"
-
-if [[ "$checksState" != "SUCCESS" ]]; then
-  fatalError "Test(s) Failed."$'\n'"$(gh pr checks "$newPRURL")"
-fi
-
+declare -a ghPRMergeArguments=(--merge)
 if isTrue "$deleteBranch"; then
-  gh pr merge --merge --delete-branch "$newPRURL"
-else
-  gh pr merge --merge "$newPRURL"
+  ghPRMergeArguments=($ghPRMergeArguments --delete-branch)
 fi
+gh-helper merge-pr "$newPRURL" --fail-fast -- $ghPRMergeArguments
