@@ -188,8 +188,9 @@ jobs:
         run: |
           set -eu
 
+          declare -r baseHeadCommitHash="$(git ls-remote "$GIT_REMOTE_NAME" "$BASE_BRANCH" | awk '{ print $1 }')"
           declare -r versionCmpURL="https://GitHub.com/${REPOSITORY}/compare/${LATEST_VERSION}...${NEXT_VERSION}"
-          declare -r baseCmpURL="https://GitHub.com/${REPOSITORY}/compare/${BASE_BRANCH}...${NEXT_VERSION}"
+          declare -r baseCmpURL="https://GitHub.com/${REPOSITORY}/compare/${baseHeadCommitHash}...${NEXT_VERSION}"
           declare -r prBody="
           This PR was created automatically.
 
