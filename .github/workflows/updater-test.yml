@@ -3,6 +3,7 @@ on:
   push:
     branches:
       - '**'
+      - 'auto-update-**'
     tags-ignore:
       - '**'
     paths:
